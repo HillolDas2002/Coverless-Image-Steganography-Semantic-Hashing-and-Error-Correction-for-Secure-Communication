@@ -87,16 +87,16 @@ python Steganography.py
 
 ## **Academic Reference**
 **Title:** Coverless Image Steganography: Semantic Hashing and Error-Correction for Secure Communication  
-**Authors:** Soham Neogy, Hillol Das, Biswarup Das, Abir Sarkar, Sumit Jana, Dr. Abhrendu Bhattacharya* 
-**Corresponding Author:** Dr. Abhrendu Bhattacharya
+**Authors:** Soham Neogy, Hillol Das, Biswarup Das, Abir Sarkar, Sumit Jana, Dr. Abhrendu Bhattacharya*  
+**Corresponding Author:** Dr. Abhrendu Bhattacharya  
 **Year:** 2025  
 **DOI:** 10.5281/zenodo.17391613 (https://doi.org/10.5281/zenodo.17391613)  
 
 
 ## **Citation:**
-  Author       = {Soham Neogy}, {Hillol Das}, {Biswarup Das}, {Abir Sarkar}, {Sumit Jana}, {Dr. Abhrendu Bhattacharya}
-  Title        = {Coverless Image Steganography using Semantic Hashing and Error-Correction for Secure Communication}
-  Year         = {2025}
-  Publisher    = {Zenodo}
-  DOI          = {10.5281/zenodo.17391613}
-  URL          = {https://doi.org/10.5281/zenodo.17391613}
+  Author       = {Soham Neogy}, {Hillol Das}, {Biswarup Das}, {Abir Sarkar}, {Sumit Jana}, {Dr. Abhrendu Bhattacharya}  
+  Title        = {Coverless Image Steganography using Semantic Hashing and Error-Correction for Secure Communication}  
+  Year         = {2025}  
+  Publisher    = {Zenodo}  
+  DOI          = {10.5281/zenodo.17391613}  
+  URL          = {https://doi.org/10.5281/zenodo.17391613}  
